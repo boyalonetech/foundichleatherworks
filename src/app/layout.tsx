@@ -45,11 +45,11 @@ export const metadata: Metadata = {
     title: "FOUNDICH Leather Works | Premium Handmade Leather Shoes",
     description:
       "Discover premium handmade leather shoes crafted for style, comfort & durability.",
-    url: "https://www.foundich.com",
+    url: "https://foundich.com",
     siteName: "FOUNDICH Leather Works",
     images: [
       {
-        url: "https://www.foundich.com/og-image.jpg",
+        url: "https://foundich.com/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "FOUNDICH Leather Works Premium Shoes",
@@ -63,9 +63,9 @@ export const metadata: Metadata = {
     title: "FOUNDICH Leather Works | Premium Handmade Leather Shoes",
     description:
       "Discover premium handmade leather shoes crafted for style, comfort & durability.",
-    images: ["https://www.foundich.com/twitter-image.jpg"],
+    images: ["https://foundich.com/twitter-image.jpg"],
   },
-  metadataBase: new URL("https://www.foundichleatherworks.vercel.app"),
+  metadataBase: new URL("https://foundichleatherworks.vercel.app"),
   alternates: {
     canonical: "/",
   },
@@ -112,16 +112,16 @@ export default function RootLayout({
             "@type": "Store",
             name: "FOUNDICH Leather Works",
             description: "Premium handmade leather shoes",
-            url: "https://www.foundich.vercel.app",
-            logo: "https://www.foundich.vercel.app/logo.png",
+            url: "https://foundich.vercel.app",
+            logo: "https://foundich.vercel.app/logo.png",
             sameAs: [
-              "https://www.facebook.com/foundich",
-              "https://www.instagram.com/foundich",
+              "https://facebook.com/foundich",
+              "https://instagram.com/foundich",
             ],
             potentialAction: {
               "@type": "SearchAction",
               target:
-                "https://www.foundich.vercel.app/search?q={search_term_string}",
+                "https://foundich.vercel.app/search?q={search_term_string}",
               "query-input": "required name=search_term_string",
             },
           })}
